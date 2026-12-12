@@ -1,5 +1,7 @@
 # Hi, I'm Sankalp Sahu 👋
 
+![Sankalp774 project poster](docs/artwork/project-poster.png)
+
 **AI engineer, Python backend.** I build agentic AI systems with **Strands Agents**, **FastAPI**, and local or cloud LLMs (Bedrock, Ollama, LM Studio). The agent calls the tools; plain Python handles the scoring and the rules.
 
 📍 Chennai · 🎓 CSE @ SRM University · 💼 Open to AI Engineer / Python Backend roles
